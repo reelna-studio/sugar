@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugar House · Sugar Beauty</title>
+<meta name="description" content="Sugar House: حمام مغربي، باديكير، مناكير ومساج في بيتج بالكويت. ومنتجات Sugar Beauty للعناية بالجسم.">
+<meta name="theme-color" content="#fbc6e0">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_KW">
+<meta property="og:title" content="Sugar House · Sugar Beauty">
+<meta property="og:description" content="فخامة الحمام المغربي في بيتج: حمام مغربي، باديكير، مناكير ومساج. ومنتجات Sugar Beauty للعناية بالجسم.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Sugar House","description":"حمام مغربي، باديكير، مناكير ومساج في البيت","areaServed":{"@type":"Country","name":"Kuwait"},
+ "sameAs":["https://www.instagram.com/sugarhousekw_/","https://www.instagram.com/sugarbeauty_kw/"],
+ "makesOffer":[{"@type":"Offer","name":"Basic","price":"10","priceCurrency":"KWD"},{"@type":"Offer","name":"Sugar Bath","price":"13","priceCurrency":"KWD"},{"@type":"Offer","name":"Bridal Bath","price":"20","priceCurrency":"KWD"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink-1:#f7c9d9; --pink-2:#fbdde8; --pink-3:#fff3f7;
+  --rose:#b83a6e; --rose-dark:#8f2a55;
+  --ink:#3a2f37; --ink-soft:#6b5c66;
+  --silver-a:#f4f4f6; --silver-b:#a9a9b2; --silver-c:#6e6e78;
+  --white:#fffdfd; --line:rgba(58,47,55,.12);
+  --sky:#cfe6f7;
+  --radius:28px; --shadow:0 18px 50px rgba(120,50,80,.16);
+  --ar:'Tajawal',system-ui,sans-serif; --serif:'Bodoni Moda',Georgia,serif; --script:'Great Vibes',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ar);color:var(--ink);background:var(--white);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.stripes{background:repeating-linear-gradient(90deg,var(--pink-1) 0 46px,var(--pink-2) 46px 92px)}
+.silver{background:linear-gradient(100deg,var(--silver-c) 0%,var(--silver-a) 35%,var(--silver-b) 55%,var(--silver-a) 72%,var(--silver-c) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(58,47,55,.35))}
+.glitter-text{background:url(glitter.jpg) center/420px;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 1px rgba(58,47,55,.9)) drop-shadow(0 2px 4px rgba(120,60,90,.25))}
+.draft{position:fixed;inset-inline-start:12px;bottom:12px;z-index:60;background:var(--ink);color:#fff;font-size:12px;padding:6px 12px;border-radius:999px;opacity:.85}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,253,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:46px;height:auto}
+.brand b{font-family:var(--serif);font-weight:600;letter-spacing:.06em;font-size:18px}
+.brand i{font-family:var(--script);font-style:normal;color:var(--rose);font-size:22px;margin-inline-start:2px}
+.links{display:flex;gap:6px}
+.links a{padding:10px 14px;border-radius:999px;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center;transition:background .2s}
+.links a:hover{background:var(--pink-3)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:700;font-size:16px;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--rose);color:#fff;box-shadow:0 10px 26px rgba(184,58,110,.32)}
+.btn-primary:hover{background:var(--rose-dark)}
+.btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn svg{width:20px;height:20px;flex:none}
+@media (max-width:760px){.links{display:none}}
+@media (max-width:420px){.brand b,.brand i{display:none}.nav .btn{padding:10px 20px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:64px 80px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);padding:6px 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--ink-soft)}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.15;font-weight:800;margin:20px 0 16px}
+.hero h1 .glitter-text{display:inline-block;background:linear-gradient(100deg,var(--rose-dark),var(--rose) 45%,#d9719b 60%,var(--rose-dark));-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 6px rgba(184,58,110,.25))}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--ink-soft);max-width:30em;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.phone{justify-self:center;width:min(340px,80vw);aspect-ratio:9/16;border-radius:42px;padding:10px;background:linear-gradient(145deg,#fff,#d9d9df 40%,#fff 60%,#bdbdc6);box-shadow:var(--shadow),inset 0 0 0 1px rgba(255,255,255,.7);position:relative}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:34px;background:var(--pink-2)}
+.float-logo{position:absolute;inset-inline-end:-26px;bottom:40px;width:120px;padding:14px;border-radius:24px;background:rgba(255,255,255,.88);box-shadow:var(--shadow)}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-block:40px 56px;text-align:center}.cta{justify-content:center}.hero p.lead{margin-inline:auto}.float-logo{inset-inline-end:-10px;width:96px}}
+
+/* sections */
+section{padding-block:88px}
+.head{text-align:center;max-width:640px;margin:0 auto 48px}
+.head small{font-family:var(--script);font-size:34px;color:var(--rose);line-height:1}
+.head h2{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.25;margin:6px 0 12px}
+.head p{color:var(--ink-soft);font-size:17px}
+
+/* brand chooser */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.duo a{position:relative;border-radius:var(--radius);overflow:hidden;min-height:320px;display:flex;align-items:flex-end;padding:28px;color:#fff;box-shadow:var(--shadow);isolation:isolate}
+.duo a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
+.duo a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(40,24,34,.72),rgba(40,24,34,.05) 60%)}
+.duo a:hover img{transform:scale(1.05)}
+.duo h3{font-family:var(--serif);font-weight:600;font-size:30px;letter-spacing:.04em}
+.duo h3 i{font-family:var(--script);font-style:normal;font-size:34px;margin-inline-start:4px}
+.duo p{opacity:.92;font-size:16px}
+.duo .go{margin-top:12px;display:inline-flex;align-items:center;gap:8px;font-weight:700;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);padding:8px 16px;border-radius:999px;backdrop-filter:blur(6px)}
+@media (max-width:760px){.duo{grid-template-columns:1fr}.duo a{min-height:260px}}
+
+/* packages */
+.house{position:relative}
+.house::before{content:"";position:absolute;inset:0;opacity:.55;z-index:-1}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pack{background:#fff;border-radius:var(--radius);padding:30px 26px;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.9);position:relative}
+.pack.star{outline:2px solid var(--rose)}
+.pack .tag{position:absolute;top:-14px;inset-inline-start:24px;background:var(--rose);color:#fff;font-size:13px;font-weight:700;padding:4px 14px;border-radius:999px}
+.pack h3{font-family:var(--serif);font-weight:600;font-size:28px;letter-spacing:.02em;direction:ltr;text-align:right}
+.price{display:flex;align-items:baseline;gap:6px;direction:ltr;justify-content:flex-end;margin:6px 0 18px}
+.price b{font-family:var(--serif);font-size:44px;font-weight:600;color:var(--rose)}
+.price span{font-family:var(--serif);font-size:16px;color:var(--ink-soft)}
+.pack ul{list-style:none;display:grid;gap:10px;margin-bottom:26px;flex:1;align-content:start}
+.pack li{display:flex;gap:10px;align-items:flex-start}
+.pack li::before{content:"";flex:none;width:9px;height:9px;margin-top:9px;border-radius:50%;background:linear-gradient(135deg,var(--silver-a),var(--silver-c))}
+.pack .btn{width:100%}
+@media (max-width:900px){.packs{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+
+/* mixtures */
+.mixes{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.mix{text-align:center}
+.mix figure{border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--pink-3);box-shadow:0 10px 28px rgba(120,50,80,.12)}
+.mix img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mix:hover img{transform:scale(1.06)}
+.mix h4{margin-top:12px;font-weight:700;font-size:16px}
+@media (max-width:1000px){.mixes{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.mixes{grid-template-columns:repeat(2,1fr)}}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.svc figure{aspect-ratio:4/5;overflow:hidden}
+.svc figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.svc:hover figure img{transform:scale(1.04)}
+.svc .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.svc h3{font-size:24px;font-weight:800}
+.svc h3 small{font-family:var(--serif);font-weight:500;font-size:16px;color:var(--ink-soft);margin-inline-start:8px}
+.svc p{color:var(--ink-soft);margin-bottom:14px}
+.svc .btn{margin-top:auto}
+@media (max-width:900px){.services{grid-template-columns:1fr;max-width:460px;margin-inline:auto}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:var(--pink-3);border-radius:var(--radius);padding:28px;text-align:center}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:#fff;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--rose);box-shadow:0 6px 18px rgba(120,50,80,.12)}
+.step h4{font-size:19px;font-weight:700;margin-bottom:6px}
+.step p{color:var(--ink-soft)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* beauty */
+.beauty{background:linear-gradient(180deg,var(--white),#f4f9fd 40%,var(--white))}
+.beauty-logo{font-family:var(--script);font-size:clamp(56px,8vw,84px);color:var(--rose);line-height:1;text-align:center}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card figure{aspect-ratio:960/877;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.04)}
+.card .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.08em;direction:ltr;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;justify-content:flex-end}
+.chips span{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--pink-3);border:1px solid var(--line)}
+.card .btn{margin-top:auto}
+.sprays{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.spray{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:42% 1fr;align-items:center;overflow:hidden}
+.spray img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.spray .body{padding:20px}
+.spray h3{font-family:var(--serif);font-size:24px;font-weight:600;direction:ltr;text-align:right}
+.spray p{color:var(--ink-soft);font-size:14px;direction:ltr;text-align:right;margin-bottom:12px}
+.spray .btn{min-height:44px;padding:10px 18px;font-size:15px}
+@media (max-width:1000px){.lines,.sprays{grid-template-columns:1fr;max-width:480px;margin-inline:auto}}
+
+/* footer */
+footer{padding-block:56px 90px;text-align:center}
+footer img{width:130px;margin:0 auto 10px}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.85);font-weight:700;direction:ltr}
+.social svg{width:18px;height:18px}
+footer small{color:var(--ink-soft)}
+
+.wa-float{position:fixed;inset-inline-end:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ===== luxe layer ===== */
+:root{--display:'El Messiri','Tajawal',serif;--blush:#fdf7f8;--plum:#3b2934;--rose:#b4446f;--rose-dark:#8a2f54;
+  --hair:linear-gradient(135deg,#ffffff,#c9c9d1 30%,#f7f7f9 50%,#a8a8b3 70%,#ffffff)}
+body{background:var(--blush);color:var(--plum);font-weight:400;letter-spacing:.005em}
+.stripes{background:
+  radial-gradient(ellipse 80% 60% at 50% 0%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%),
+  linear-gradient(180deg,rgba(255,255,255,.25),rgba(255,255,255,0) 35%,rgba(255,255,255,0) 70%,rgba(255,255,255,.3)),
+  repeating-linear-gradient(90deg,#f5cfdc 0 40px,#fae3eb 40px 80px)}
+.hero h1,.head h2,.svc h3,.step h4{font-family:var(--display);font-weight:600;color:var(--plum)}
+.hero h1{font-weight:700;letter-spacing:-.005em;line-height:1.25;font-size:clamp(38px,4.6vw,62px)}
+.hero h1 br{display:block}
+.hero h1 .nowrap{white-space:nowrap}
+@media (max-width:600px){.hero h1 .nowrap{white-space:normal}}
+.hero p.lead{color:#6f5b67;font-weight:400}
+.head h2{font-size:clamp(30px,4vw,46px);letter-spacing:0}
+.head p{color:#7a6672;font-weight:300;font-size:18px}
+.head small{display:block;color:var(--rose)}
+.head small::after{content:"";display:block;width:150px;height:12px;margin:10px auto 2px;
+  background:
+    linear-gradient(90deg,transparent,#b9b9c3) left center/62px 1px no-repeat,
+    linear-gradient(270deg,transparent,#b9b9c3) right center/62px 1px no-repeat,
+    linear-gradient(45deg,#fff,#a9a9b4) center/9px 9px no-repeat;
+  -webkit-mask:none}
+.beauty-logo + h2{margin-top:2px}
+.eyebrow{background:rgba(255,255,255,.7);border:1px solid rgba(190,190,200,.6);letter-spacing:.08em;font-family:var(--serif);font-size:13px;color:#6f5b67}
+header{background:rgba(253,247,248,.82);border-bottom:1px solid rgba(180,180,190,.35)}
+.links a{font-weight:400;color:#5d4a56}
+.btn{font-weight:500;letter-spacing:.01em}
+.btn-primary{background:linear-gradient(135deg,#c2557f,var(--rose) 45%,var(--rose-dark));box-shadow:0 10px 26px rgba(180,68,111,.28),inset 0 0 0 1px rgba(255,255,255,.35)}
+.btn-ghost{background:linear-gradient(#fff,#fff) padding-box,var(--hair) border-box;border:1.5px solid transparent;color:var(--plum)}
+.pack,.card,.svc{border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--hair) border-box;box-shadow:0 22px 60px rgba(120,50,80,.12)}
+.pack.star{outline:none;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#e6a3bd,var(--rose),#e6a3bd) border-box}
+.pack h3,.card h3{color:var(--plum)}
+.price b{background:linear-gradient(135deg,#c2557f,var(--rose-dark));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pack li{color:#5d4a56}
+.step{background:linear-gradient(#fff9fb,#fff9fb) padding-box,var(--hair) border-box;border:1.5px solid transparent}
+.step::before{border:1.5px solid transparent;background:linear-gradient(#fff,#fff) padding-box,var(--hair) border-box}
+.mix figure{box-shadow:0 14px 34px rgba(120,50,80,.12);outline:1.5px solid rgba(200,200,210,.7);outline-offset:4px}
+.mix h4{font-family:var(--display);font-weight:600;color:var(--plum)}
+.duo a{box-shadow:0 26px 60px rgba(90,30,60,.22)}
+.duo a::after{background:linear-gradient(0deg,rgba(45,22,36,.78),rgba(45,22,36,.08) 62%)}
+.chips span{background:#fff;border:1px solid rgba(190,190,200,.7);color:#5d4a56}
+.beauty{background:linear-gradient(180deg,var(--blush),#f6f8fc 45%,var(--blush))}
+footer{position:relative}
+.phone{background:var(--hair)}
+.float-logo{border:1px solid rgba(200,200,210,.7)}
+/* ===== brand colours (from their menu card) ===== */
+:root{--stripe-a:#fbc6e0;--stripe-b:#fdd2e8;--char:#3f3b3e;--char-2:#2c292b;--plum:#3f3b3e;
+  --rose:#3f3b3e;--rose-dark:#2c292b;--blush:#fdd2e8;
+  --hair:linear-gradient(135deg,#ffffff,#bdbdc6 28%,#f4f4f7 50%,#9c9ca8 72%,#ffffff)}
+body{background:repeating-linear-gradient(90deg,var(--stripe-a) 0 64px,var(--stripe-b) 64px 128px);color:var(--char)}
+.stripes,.beauty{background:transparent}
+section{position:relative}
+header{background:rgba(251,198,224,.92);border-bottom:1px solid rgba(255,255,255,.6)}
+.links a{color:var(--char);font-weight:500}
+.links a:hover{background:rgba(255,255,255,.55)}
+.hero h1,.head h2,.svc h3,.step h4,.mix h4,.pack h3,.card h3{color:var(--char)}
+.hero h1 .glitter-text{background:url(glitter.jpg) center/380px;-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 1.2px rgba(50,45,50,1)) drop-shadow(0 0 .6px rgba(50,45,50,1)) drop-shadow(0 3px 6px rgba(90,40,70,.25))}
+.hero p.lead,.head p{color:#5a5458}
+.head small,.brand i,.beauty-logo{color:var(--char)}
+.head small{background:linear-gradient(100deg,#55525a,#a7a6ad 35%,#4d4a50 55%,#9d9ca4 75%,#4d4a50);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;margin:0 auto}
+.beauty-logo{background:linear-gradient(100deg,#55525a,#b3b2b9 35%,#46434a 55%,#a4a3aa 75%,#46434a);-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;margin:0 auto;padding:0 10px}
+.head small::after{background:
+    linear-gradient(90deg,transparent,#7d7a82) left center/62px 1px no-repeat,
+    linear-gradient(270deg,transparent,#7d7a82) right center/62px 1px no-repeat,
+    linear-gradient(45deg,#fff,#7d7a82) center/9px 9px no-repeat}
+.eyebrow{background:rgba(255,255,255,.75);color:var(--char);border-color:rgba(255,255,255,.9)}
+.btn-primary{background:linear-gradient(135deg,#55515a,var(--char) 45%,var(--char-2));color:#fff;box-shadow:0 10px 26px rgba(60,40,55,.28),inset 0 0 0 1px rgba(255,255,255,.25)}
+.btn-primary:hover{background:var(--char-2)}
+.btn-ghost{color:var(--char)}
+.price b{background:linear-gradient(135deg,#5b5860,#2c292b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pack.star{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ffffff,#8f8e98,#ffffff,#8f8e98) border-box}
+.pack .tag{background:var(--char)}
+.pack,.card,.svc{box-shadow:0 22px 50px rgba(140,60,100,.16)}
+.step{background:linear-gradient(rgba(255,255,255,.88),rgba(255,255,255,.88)) padding-box,var(--hair) border-box}
+.step::before{color:var(--char)}
+.mix figure{outline-color:rgba(255,255,255,.95)}
+.chips span{border-color:rgba(160,160,170,.6)}
+.duo a::after{background:linear-gradient(0deg,rgba(40,30,38,.74),rgba(40,30,38,.06) 62%)}
+.float-logo{background:rgba(255,255,255,.92)}
+footer{border-top:1px solid rgba(255,255,255,.6)}
+
+.price-slot{display:none;direction:ltr;text-align:right;font-family:var(--serif);font-size:22px;font-weight:600;color:var(--char)}
+.price-slot.on{display:block}
+.price-slot span{font-size:14px;color:#6a646a;margin-left:4px}
+/* ===== glitter feminine layer ===== */
+:root{--silver-ink:#6b6470;--silver-soft:#8a8390;--glit:linear-gradient(105deg,rgba(255,255,255,0) 25%,rgba(255,255,255,.45) 45%,rgba(255,255,255,0) 62%),url(glitter_silver.jpg) center/240px}
+/* glitter writing (headings, names, prices) */
+.hero h1,.hero h1 .glitter-text,.head h2,.head small,.beauty-logo,.pack h3,.card h3,.svc h3,.step h4,.mix h4,.duo h3,.duo h3 i,
+.price b,.price span,.price-slot,.brand b,.brand i{
+  background:var(--glit);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 .9px rgba(85,70,82,.95)) drop-shadow(0 2px 5px rgba(150,70,110,.22))}
+.hero h1{font-weight:700}
+.hero h1 .glitter-text{filter:none}
+.svc h3 small{background:none;color:var(--silver-soft);-webkit-text-fill-color:var(--silver-soft);filter:none}
+.head small{font-size:38px}
+/* soft silver body text, never black */
+body,.hero p.lead,.head p,.pack li,.svc p,.step p,.chips span,.links a,.eyebrow,footer small,.social a,.duo p{color:var(--silver-ink)}
+.hero p.lead,.head p,.svc p,.step p{font-weight:500}
+/* brand reads SUGAR House (left to right) */
+.brand{direction:ltr}
+.brand b{font-size:19px}.brand i{font-size:24px}
+/* feminine buttons: white pearl with glitter border */
+.btn-primary,.btn-ghost{color:var(--silver-ink);font-weight:700}
+.btn-primary{background:linear-gradient(#fff,#fff) padding-box,var(--glit) border-box;border:2.5px solid transparent;
+  box-shadow:0 10px 26px rgba(215,95,150,.28)}
+.btn-primary:hover{background:linear-gradient(#fff5fa,#fff5fa) padding-box,var(--glit) border-box}
+.btn-ghost{background:linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.82)) padding-box,var(--hair) border-box;border:1.5px solid transparent}
+.pack .tag{background:linear-gradient(#fff,#fff) padding-box,var(--glit) border-box;border:2px solid transparent;color:var(--silver-ink)}
+.pack.star{background:linear-gradient(#fff,#fff) padding-box,var(--glit) border-box;border:2.5px solid transparent}
+/* brand cards: pink veil instead of dark */
+.duo a{color:var(--silver-ink)}
+.duo a::after{background:linear-gradient(0deg,rgba(253,214,234,.97),rgba(253,214,234,.75) 32%,rgba(253,214,234,0) 62%)}
+.duo .go{background:rgba(255,255,255,.85);border:1.5px solid rgba(255,255,255,.95);color:var(--silver-ink)}
+.step::before{color:var(--silver-ink)}
+.draft{background:rgba(255,255,255,.9);color:var(--silver-ink);border:1px solid rgba(190,190,200,.7)}
+.wa-float{background:linear-gradient(#f59ac4,#f59ac4) padding-box,var(--glit) border-box;border:3px solid transparent;box-shadow:0 10px 26px rgba(215,95,150,.35)}
+</style>
+</head>
+<body>
+<a class="draft" href="#top" aria-label="نموذج أولي">نموذج أولي · للمراجعة</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Sugar House"><img src="logo_silver_cutout.png" alt="شعار Sugar House"><b>SUGAR</b><i>House</i></a>
+    <nav class="links" aria-label="الأقسام">
+      <a href="#house">الحمام المغربي</a>
+      <a href="#mixes">الخلطات</a>
+      <a href="#services">الأظافر والمساج</a>
+      <a href="#beauty">منتجات Sugar Beauty</a>
+    </nav>
+    <a class="btn btn-primary" data-wa="هلا، أبي أحجز حمام مغربي" href="#">احجزي</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero stripes" style="padding:0">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Sugar House · Sugar Beauty</span>
+        <h1><span class="nowrap">فخامة الحمام المغربي</span><br><span class="glitter-text">في بيتج</span></h1>
+        <p class="lead">تجربة سبا متكاملة توصلج لين بيتج: حمام مغربي، باديكير، مناكير ومساج. ومنتجات Sugar Beauty تكمل عنايتج كل يوم.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#house">شوفي الباقات</a>
+          <a class="btn btn-ghost" href="#beauty">تسوقي المنتجات</a>
+        </div>
+      </div>
+      <div class="phone reveal">
+        <video src="hero.mp4" poster="hero_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="فيديو كبّ الخلطات"></video>
+        <img class="float-logo" src="logo_silver_cutout.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><small>The World of Sugar</small><h2>عالم Sugar</h2><p>اختاري تجربتج: جلسة دلال في بيتج، أو منتجات تكمل عنايتج كل يوم.</p></div>
+      <div class="duo">
+        <a class="reveal" href="#house"><img src="mix_soap.jpg" alt="صابون مغربي"><div><h3>SUGAR <i>House</i></h3><p>حمام مغربي، باديكير، مناكير ومساج في بيتج</p><span class="go">الباقات ←</span></div></a>
+        <a class="reveal" href="#beauty"><img src="sb_12.jpg" alt="منتجات Sugar Beauty"><div><h3><i>Sugar Beauty</i></h3><p>سنفرة، صابون، ومرطب للجسم</p><span class="go">المنتجات ←</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="house" class="house stripes">
+    <div class="wrap">
+      <div class="head reveal"><small>Moroccan Bath</small><h2>باقات الحمام المغربي</h2><p>كل باقة طقس متكامل، نجهزه لج بكل تفاصيله في بيتج.</p></div>
+      <div class="packs">
+        <article class="pack reveal">
+          <h3>Basic</h3>
+          <div class="price"><b>10</b><span>KD</span></div>
+          <ul><li>صابون مغربي</li><li>سنفرة تبييض</li><li>مرطب</li><li>ليفة</li></ul>
+          <a class="btn btn-ghost" data-wa="هلا، أبي أحجز باقة Basic" href="#">احجزي Basic</a>
+        </article>
+        <article class="pack reveal">
+          <h3>Sugar Bath</h3>
+          <div class="price"><b>13</b><span>KD</span></div>
+          <ul><li>تبريمة مغربية</li><li>نوعين سنفرة</li><li>مرطب</li><li>ليفة</li></ul>
+          <a class="btn btn-ghost" data-wa="هلا، أبي أحجز باقة Sugar Bath" href="#">احجزي Sugar Bath</a>
+        </article>
+        <article class="pack star reveal">
+          <span class="tag">للعروس</span>
+          <h3>Bridal Bath</h3>
+          <div class="price"><b>20</b><span>KD</span></div>
+          <ul><li>تبريمة مغربية</li><li>صابونية</li><li>سنفرتين تبييض</li><li>سنفرة ترطيب</li><li>خلطة للشعر</li><li>بخور</li><li>خمرية</li></ul>
+          <a class="btn btn-primary" data-wa="هلا، أبي أحجز باقة Bridal Bath" href="#">احجزي Bridal Bath</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="mixes">
+    <div class="wrap">
+      <div class="head reveal"><small>Our Mixtures</small><h2>خلطاتنا</h2><p>كل خلطة بلونها وقوامها الطبيعي.</p></div>
+      <div class="mixes">
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_soap.jpg" alt="صابون مغربي"></figure><h4>صابون مغربي</h4></div>
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_white.jpg" alt="سنفرة تبييض"></figure><h4>سنفرة تبييض</h4></div>
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_coffee.jpg" alt="سنفرة القهوة"></figure><h4>سنفرة القهوة</h4></div>
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_green.jpg" alt="خلطة للشعر"></figure><h4>خلطة للشعر</h4></div>
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_khum.jpg" alt="خمرية"></figure><h4>خمرية</h4></div>
+        <div class="mix reveal"><figure><img loading="lazy" src="mix_salt.jpg" alt="سنفرة ترطيب"></figure><h4>سنفرة ترطيب</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="stripes">
+    <div class="wrap">
+      <div class="head reveal"><small>Beauty at Home</small><h2>باديكير، مناكير ومساج</h2><p>لمسات العناية اللي تستاهلينها، بهدوء بيتج.</p></div>
+      <div class="services">
+        <article class="svc reveal"><figure><img loading="lazy" src="srv_pedicure.jpg" alt="باديكير"></figure><div class="body"><h3>باديكير<small>Pedicure</small></h3><div class="price-slot" data-price="pedicure"></div><p>عناية متكاملة تخلي قدميج ناعمة ومرتاحة.</p><a class="btn btn-ghost" data-wa="هلا، أبي أحجز باديكير" href="#">احجزي باديكير</a></div></article>
+        <article class="svc reveal"><figure><img loading="lazy" src="srv_manicure.jpg" alt="مناكير"></figure><div class="body"><h3>مناكير<small>Manicure</small></h3><div class="price-slot" data-price="manicure"></div><p>أظافر مرتبة ويدين ناعمة بلمسة أنيقة.</p><a class="btn btn-ghost" data-wa="هلا، أبي أحجز مناكير" href="#">احجزي مناكير</a></div></article>
+        <article class="svc reveal"><figure><img loading="lazy" src="srv_massage.jpg" alt="مساج"></figure><div class="body"><h3>مساج<small>Massage</small></h3><div class="price-slot" data-price="massage"></div><p>جلسة استرخاء بزيوت دافئة وأجواء هادئة.</p><a class="btn btn-ghost" data-wa="هلا، أبي أحجز مساج" href="#">احجزي مساج</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><small>Easy Booking</small><h2>حجزج بكل سهولة</h2></div>
+      <div class="steps">
+        <div class="step reveal"><h4>اختاري الخدمة</h4><p>حمام مغربي، باديكير، مناكير أو مساج.</p></div>
+        <div class="step reveal"><h4>راسلينا بالواتساب</h4><p>نتفق على اليوم والوقت المناسب لج.</p></div>
+        <div class="step reveal"><h4>نوصل لج البيت</h4><p>بكل الأدوات والخلطات، وانتي بس استمتعي.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="beauty" class="beauty">
+    <div class="wrap">
+      <div class="head reveal"><div class="beauty-logo">Sugar Beauty</div><h2>منتجات العناية بالجسم</h2><p>Be shine like Sugar Beauty</p></div>
+      <div class="lines">
+        <article class="card reveal"><figure><img loading="lazy" src="sb_11.jpg" alt="مجموعة BLACK"></figure><div class="body"><h3>BLACK</h3><div class="price-slot" data-price="black"></div><div class="chips"><span>Body Scrub</span><span>Body Soap</span><span>Body Butter</span></div><a class="btn btn-ghost" data-wa="هلا، أبي أطلب من مجموعة BLACK" href="#">اطلبي BLACK</a></div></article>
+        <article class="card reveal"><figure><img loading="lazy" src="sb_12.jpg" alt="مجموعة PINK"></figure><div class="body"><h3>PINK</h3><div class="price-slot" data-price="pink"></div><div class="chips"><span>Body Scrub</span><span>Body Soap</span><span>Whitening Body Butter</span></div><a class="btn btn-ghost" data-wa="هلا، أبي أطلب من مجموعة PINK" href="#">اطلبي PINK</a></div></article>
+        <article class="card reveal"><figure><img loading="lazy" src="sb_13.jpg" alt="مجموعة BLUE"></figure><div class="body"><h3>BLUE</h3><div class="price-slot" data-price="blue"></div><div class="chips"><span>Body Scrub</span><span>Body Soap</span><span>Body Butter</span></div><a class="btn btn-ghost" data-wa="هلا، أبي أطلب من مجموعة BLUE" href="#">اطلبي BLUE</a></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="stripes">
+  <div class="wrap">
+    <img src="logo_silver_cutout.png" alt="شعار Sugar House">
+    <div class="social">
+      <a href="https://www.instagram.com/sugarhousekw_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@sugarhousekw_</a>
+      <a href="https://www.instagram.com/sugarbeauty_kw/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@sugarbeauty_kw</a>
+    </div>
+    <small>© Sugar House · Sugar Beauty — الكويت</small>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa="هلا 🌸" href="#" aria-label="راسلينا بالواتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+// ===== SITE CONFIG: fill these before launch =====
+const SITE = {
+  whatsapp: '965XXXXXXXX',          // real number, country code, no +
+  prices: {                          // KD; leave null to hide the price
+    pedicure: null, manicure: null, massage: null,
+    black: null, pink: null, blue: null
+  }
+};
+const WA_NUMBER = SITE.whatsapp;
+document.querySelectorAll('[data-price]').forEach(el => {
+  const v = SITE.prices[el.dataset.price];
+  if (v != null) { el.innerHTML = v + '<span>KD</span>'; el.classList.add('on'); }
+});
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(a.dataset.wa);
+  a.target = '_blank'; a.rel = 'noopener';
+});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 6) * 70 + 'ms'; io.observe(el); });
+</script>
+</body>
+</html>
