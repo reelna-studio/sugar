@@ -221,7 +221,8 @@ footer img{width:130px;margin:0 auto 10px}
 /* dock (mobile + desktop) */
 .dock{position:fixed;z-index:60;inset-inline:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;justify-content:center;pointer-events:none}
 .dock>*{pointer-events:auto}
-.dock .main{flex:1;max-width:420px}
+.dock .main{flex:1;max-width:420px;transition:opacity .3s,transform .3s}
+.dock .main.off{opacity:0;transform:translateY(16px);pointer-events:none}
 .dock .ico{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;position:relative;flex:none}
 .dock .ico svg{width:26px;height:26px}
 .wa{background:linear-gradient(var(--pinkhot),var(--pinkhot)) padding-box,var(--glit) border-box;border:3px solid transparent;box-shadow:0 10px 26px rgba(215,95,150,.35)}
@@ -597,6 +598,10 @@ const vio = new IntersectionObserver(es => es.forEach(e => {
   else if (v.getAttribute('src')) v.pause();
 }), {rootMargin: '120px'});
 $$('.mix video').forEach(v => vio.observe(v));
+
+// ---- dock CTA only after the hero CTA leaves the screen
+const dockMain = $('.dock .main'); dockMain.classList.add('off');
+new IntersectionObserver(([e]) => dockMain.classList.toggle('off', e.isIntersecting)).observe($('.hero .cta'));
 
 // ---- ribbon loop: duplicate content
 const tr = $('#track'); tr.innerHTML += tr.innerHTML;
